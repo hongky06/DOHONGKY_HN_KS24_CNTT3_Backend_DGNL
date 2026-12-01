@@ -9,3 +9,4 @@ CREATE TABLE IF NOT EXISTS employees (
     hired_at DATE NOT NULL DEFAULT CURRENT_DATE,
     CONSTRAINT fk_employees_room FOREIGN KEY (room_id) REFERENCES rooms (id)
 );
+
