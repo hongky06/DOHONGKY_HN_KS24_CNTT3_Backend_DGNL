@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/cinemabox/sql/fresher/f1_employees.sql" value="c989d7fe-d6c5-47c3-b397-864accf8c44b" />
+    <file url="file://$PROJECT_DIR$/cinemabox/sql/fresher/f2_ve_theo_the_loai.sql" value="c989d7fe-d6c5-47c3-b397-864accf8c44b" />
+    <file url="file://$PROJECT_DIR$/cinemabox/sql/fresher/f3_khach_mua_nhieu.sql" value="c989d7fe-d6c5-47c3-b397-864accf8c44b" />
+    <file url="file://$PROJECT_DIR$/cinemabox/sql/intern/i1_phim_thang_11.sql" value="c989d7fe-d6c5-47c3-b397-864accf8c44b" />
+    <file url="file://$PROJECT_DIR$/cinemabox/sql/intern/i2_suat_buoi_toi.sql" value="c989d7fe-d6c5-47c3-b397-864accf8c44b" />
+    <file url="file://$PROJECT_DIR$/cinemabox/sql/intern/i3_ve_khach_gold.sql" value="c989d7fe-d6c5-47c3-b397-864accf8c44b" />
+    <file url="file://$PROJECT_DIR$/cinemabox/src/main/resources/data.sql" value="c989d7fe-d6c5-47c3-b397-864accf8c44b" />
+  </component>
+</project>
